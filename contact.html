@@ -13,16 +13,17 @@
     <nav class="navbar">
         <h1 class="logo">MyPortfolio</h1>
         <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
+        <button id="themeBtn">🌙</button>
     </nav>
 </header>
 
 <section class="contact-form">
     <h2>Contact Me</h2>
-    <form action="#" method="post">
+    <form id="contactForm" action="#" method="post">
       <div class="form-group">
         <label for="name">Full Name</label>
         <input type="text" id="name" name="name" placeholder="Your name" required>
@@ -59,10 +60,9 @@
         <div class="footer-box">
             <h3>Quick Links</h3>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
             </ul>
             <!--Contact Info-->
         </div>
@@ -87,5 +87,7 @@
         </div>
         </div>
     </footer>
+    <button id="topBtn">↑</button>
+    <script src="script.js"></script>
 </body>
 </html>

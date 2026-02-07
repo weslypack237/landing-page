@@ -14,10 +14,11 @@
         <nav class="navbar">
             <h1 class="logo">MyPortfolio</h1>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
             </ul>
+            <button id="themeBtn">🌙</button>
         </nav>
     </header>
 
@@ -29,12 +30,16 @@
       
       <h2>Hello, I'm Elong wesly 👋</h2>
       <p>A passionate developer creating modern web experiences, responsive, and beautiful websites</p>
+      <p id="welcomeMsg"></p>
         <a href="about.html" class="btn-sm">Learn More</a>
     </div>
     </section>
 
     <!-- CARDS / FEATURES SECTION -->
-    <section class="cards" id="projects">
+     <div style="text-align:center; margin:20px;">
+    <button id="toggleProjects" class="btn">View Projects</button>
+    </div>
+    <section class="cards hidden" id="projects">
         <h2>My Projects/Skills</h2><br>
 
         <div class="card-container">
@@ -103,9 +108,9 @@
         <div class="footer-box">
             <h3>Quick Links</h3>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
             </ul>
             <!--Contact Info-->
         </div>
@@ -130,6 +135,8 @@
         </div>
         </div>
     </footer>
+    <button id="topBtn">↑</button>
+    <script src="script.js"></script>
 
 </body>
 </html>
